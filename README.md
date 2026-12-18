@@ -28,7 +28,8 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
-'''css
+'''
+css
 * {
     box-sizing: border-box;
 }
