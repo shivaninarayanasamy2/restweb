@@ -1,0 +1,52 @@
+{% extends 'restaurant/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>GOOD FOOD, GOOD MOOD!</h2>
+        <p>Discover delicious flavours made fresh
+        for every moment. Enjoy great food with
+        your favourite people.</p>
+        <a href="{% url 'menu' %}" class="btn">EXPLORE MENU</a>
+    </div>
+</section>
+
+<section class="home-cards">
+
+    <div class="home-card">
+        <img src="{% static 'restaurant/images/burger.jpg' %}">
+        <h2>Our Special Menu</h2>
+        <p>Discover our signature burgers,
+        pizzas and delicious meals.</p>
+        <a href="{% url 'menu' %}">Explore our menu →</a>
+    </div>
+
+    <div class="home-card">
+        <img src="{% static 'restaurant/images/dining.jpg' %}">
+        <h2>Dining Experience</h2>
+        <p>A comfortable place to enjoy
+        wonderful moments with friends.</p>
+        <a href="{% url 'contact' %}">Visit us →</a>
+    </div>
+
+    <div class="home-card">
+        <img src="{% static 'restaurant/images/chef.jpg' %}">
+        <h2>Opening Hours</h2>
+        <p>Mon - Fri: 10 AM - 10 PM</p>
+        <p>Saturday: 10 AM - 11 PM</p>
+        <p>Sunday: 11 AM - 9 PM</p>
+    </div>
+
+</section>
+
+<section class="about">
+    <h2>Welcome to Urban Plate</h2>
+    <p>We believe that every meal should be
+    special. Our chefs prepare fresh and
+    delicious food using quality ingredients.
+    Visit us and enjoy the experience!</p>
+</section>
+
+{% endblock %}
