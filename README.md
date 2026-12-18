@@ -28,8 +28,7 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
-'''
-css
+```css
 * {
     box-sizing: border-box;
 }
@@ -229,7 +228,7 @@ footer {
         font-size: 28px;
     }
 }
-'''
+```
 
 ## OUTPUT:
 <img width="1896" height="961" alt="image" src="https://github.com/user-attachments/assets/0782c6af-6197-4b01-a9b8-a14ee69baf15" />
